@@ -1,0 +1,15 @@
+.selectContainer {
+  width: 100%;
+  height: auto;
+  gap: 20px;
+  display: flex;
+}
+.profileSelect {
+  width: 100px;
+  height: 100px;
+}
+.profileSelect img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}

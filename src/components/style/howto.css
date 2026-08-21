@@ -1,0 +1,81 @@
+.howto {
+  width: 70%;
+  min-height: 200px;
+  margin-top: 50px;
+  background: linear-gradient(135deg, #000000 0%, #06143a 50%, #00124d 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 18, 77, 0.35);
+}
+
+.howto h2 {
+  margin-bottom: 25px;
+  font-family: "Poppins", sans-serif;
+}
+
+.insta {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  width: 180px;
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+
+  transition: 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.top span {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  background: linear-gradient(135deg, #5a7cff, #3532ff);
+
+  border-radius: 50%;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+
+  box-shadow: 0 4px 10px rgba(53, 50, 255, 0.35);
+}
+
+.top svg {
+  font-size: 30px;
+  color: #7ea7ff;
+}
+
+.bottom p {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d7e3ff;
+}

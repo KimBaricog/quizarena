@@ -1,0 +1,55 @@
+.mainLobby {
+  width: 100%;
+  height: 100vh;
+
+  background-image: url("../../assets/image/Lobby.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.Create button {
+  width: 350px;
+  height: 200px;
+  cursor: pointer;
+  border-radius: 20px;
+  border: none;
+  color: white;
+}
+.Create {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.Create button:hover {
+  transform: scale(1.02);
+  transition: all 0.2s ease-in-out;
+}
+.Create button p {
+  margin-top: 20px;
+}
+#QuickPlay img {
+  width: 100px;
+}
+#createRoom {
+  background: linear-gradient(135deg, #0a45d8, #0432bb);
+  box-shadow: 0 4px 12px rgba(4, 50, 187, 0.3);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#QuickPlay {
+  background: linear-gradient(135deg, #8e52fd, #5000da);
+  box-shadow: 0 4px 12px rgba(80, 0, 218, 0.3);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  display: flex;
+  flex-direction: column;
+}

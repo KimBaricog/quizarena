@@ -1,0 +1,34 @@
+.editContainer {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.214);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  left: 0;
+  color: #a6a6a6;
+}
+.mainContainer {
+  background-color: #030a2a;
+  width: 600px;
+  height: 400px;
+}
+.editContainer #confirmButton {
+  background-color: #7c3aed;
+  border: none;
+  cursor: pointer;
+  color: #f8f5f5;
+}
+.top input {
+  height: 50px;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  color: #f6f3f3;
+  font-size: 25px;
+}
